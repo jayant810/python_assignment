@@ -1,0 +1,20 @@
+2026-03-13 15:50:14,497 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:34,461 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:34,462 - trading_bot - INFO - Attempting to place order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.05}
+2026-03-13 15:50:35,358 - trading_bot - INFO - Order placed successfully: orderId=12785995119, status=NEW
+2026-03-13 15:50:35,358 - trading_bot - DEBUG - Full response: {'orderId': 12785995119, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc52cf05b61225a6386e89e', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.050', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773397235271}
+2026-03-13 15:50:40,380 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:40,382 - trading_bot - INFO - Attempting to place order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 2500.0, 'timeInForce': 'GTC'}
+2026-03-13 15:50:41,304 - trading_bot - INFO - Order placed successfully: orderId=8533352211, status=NEW
+2026-03-13 15:50:41,304 - trading_bot - DEBUG - Full response: {'orderId': 8533352211, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ19958f6454edbf413f6471', 'price': '2500.00', 'avgPrice': '0.00', 'origQty': '0.500', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773397241183}
+2026-03-13 15:50:46,220 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:46,221 - trading_bot - INFO - Attempting to place order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.05, 'stopPrice': 60000.0}
+2026-03-13 15:50:47,069 - trading_bot - INFO - Order placed successfully: orderId=None, status=None
+2026-03-13 15:50:47,069 - trading_bot - DEBUG - Full response: {'algoId': 1000000024435471, 'clientAlgoId': 'x-Cb7ytekJ1500f64456db57910ecf32', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.050', 'algoStatus': 'NEW', 'triggerPrice': '60000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1773397246980, 'updateTime': 1773397246980, 'triggerTime': 0, 'goodTillDate': 0}
+2026-03-13 15:50:51,688 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:51,689 - trading_bot - ERROR - Input Validation Error: Invalid symbol: 'INVALID'. Must be like 'BTCUSDT'.
+2026-03-13 15:50:57,474 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:50:57,475 - trading_bot - ERROR - Input Validation Error: Price is required for LIMIT orders.
+2026-03-13 15:51:02,105 - trading_bot - INFO - Successfully initialized Binance Futures Testnet client.
+2026-03-13 15:51:02,106 - trading_bot - INFO - Attempting to place order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0001}
+2026-03-13 15:51:02,901 - trading_bot - ERROR - Binance API Error: 400 Precision is over the maximum defined for this asset.

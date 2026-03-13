@@ -1,0 +1,13 @@
+# Environments
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Logs (keep for submission, but usually ignored)
+# trading_bot.log  <-- We keep this for the specific requirement
+
+# OS files
+.DS_Store
+Thumbs.db
